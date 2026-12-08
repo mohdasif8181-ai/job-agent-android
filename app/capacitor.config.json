@@ -1,0 +1,7 @@
+{
+  "appId": "in.asif.jobagent",
+  "appName": "Job Agent",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": {}
+}
